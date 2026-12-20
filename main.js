@@ -69,7 +69,7 @@ if (window.gsap && window.ScrollTrigger) {
     });
 
     gsap.utils.toArray('.count').forEach(el => {
-      gsap.from(el, { textContent: 0, snap: { textContent: el.dataset.to ? 0.5 : 1 }, duration: 1.6, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
+      gsap.from(el, { textContent: 0, snap: { textContent: el.dataset.to ? 0.1 : 1 }, duration: 1.6, ease: 'power2.out', scrollTrigger: { trigger: el, start: 'top 90%', once: true } });
     });
 
     // Fade up blocks as they enter the screen
